@@ -1,0 +1,134 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:07.920
+Let's move a project from Codex to Claude. We'll use a fictional tablet app called Orbit, and keep its history on this Mac.
+
+2
+00:00:07.920 --> 00:00:18.440
+Open All projects. Search by name, collection or tag. Filter for favourites or duplicate names. Choose Recent to bring your last workspace back to the top.
+
+3
+00:00:18.440 --> 00:00:27.920
+Choose List for a compact overview. Each row shows open tasks, completed work and notes. Only a small set of rows loads into view as you scroll.
+
+4
+00:00:27.920 --> 00:00:37.760
+On Board, drag a card from Building to Testing. Scroll sideways for more stages. In Grid, drag cards to reorder them, then use Manual sort.
+
+5
+00:00:37.760 --> 00:00:45.360
+Open Orbit and check the branch at the top. The overview gives you your next task. Click Organize below the landscape.
+
+6
+00:00:45.360 --> 00:00:55.600
+Choose a stage, cover and icon. Add a collection and comma-separated tags. Pin a favourite, or hide a private project from global search and Quick actions.
+
+7
+00:00:55.600 --> 00:01:05.120
+In Settings, choose a global shortcut and save. While Continuum is running, press Control and Option with your chosen key, or click Quick actions.
+
+8
+00:01:05.120 --> 00:01:15.080
+Choose a project and destination. Resume opens a draft. Capture clipboard brings copied text into review. Search and commands opens the command palette.
+
+9
+00:01:15.080 --> 00:01:24.760
+In Orbit, press Command I. Click Find Codex sessions and select the local sessions folder, or a narrower date folder. You can also paste a checkpoint.
+
+10
+00:01:24.760 --> 00:01:35.200
+These are example files. Choose one session to inspect its visible messages. If the format is unsupported, paste a summary with one decision or task per line.
+
+11
+00:01:35.200 --> 00:01:44.840
+Choose Git snapshot and select the root of a trusted working copy. Review the current branch, changed files and recent commit titles. Here's a sample.
+
+12
+00:01:44.840 --> 00:01:54.040
+Check the project, source and proposed record count. Automatic masking can miss secrets, so read the text before choosing Import into Orbit.
+
+13
+00:01:54.040 --> 00:02:04.400
+In Memory, select a proposal. Approve useful facts, edit mistakes and reject irrelevant notes. Pin essential constraints so they travel with your handoff.
+
+14
+00:02:04.400 --> 00:02:14.720
+Two sources disagree about the pairing timeout. Compare the evidence. Accept the new value, keep the existing one, save an alternative or leave it unresolved.
+
+15
+00:02:14.720 --> 00:02:25.800
+Open Project DNA. Check the suggested next step, task counts and the activity chart. The inspector flags conflicts, aging notes and missing documentation.
+
+16
+00:02:25.800 --> 00:02:36.880
+Scroll down to compare recorded contributions by source, including completed tasks, decisions, issues and estimated input tokens. These reflect the notes you saved.
+
+17
+00:02:36.880 --> 00:02:45.800
+To reuse knowledge, open Related projects on the overview. Select a workspace and save the link. Choose Browse to see its confirmed notes.
+
+18
+00:02:45.800 --> 00:02:54.240
+Choose a note to propose it in Orbit. Approve it in Memory. This creates a separate copy. Future edits stay in their own projects.
+
+19
+00:02:54.240 --> 00:03:04.720
+For reusable guidance, go to Settings, then Performance and shared preferences. Enter a preference and save. Enable it under Organize in each project that needs it.
+
+20
+00:03:04.720 --> 00:03:14.800
+Return to Project DNA and choose Resume in Claude. You can also prepare a draft for Codex, ChatGPT or Gemini. Nothing is sent automatically.
+
+21
+00:03:14.800 --> 00:03:25.040
+Compare the approved context and draft token estimates. Exact repeats are suppressed by default. Keep them if needed, and check that all important decisions appear.
+
+22
+00:03:25.040 --> 00:03:35.480
+Review the next step and sensitive values. Click Copy handoff. Paste into Claude and attach relevant files, or use Claude Code in the same working folder.
+
+23
+00:03:35.480 --> 00:03:46.240
+For a reusable file, choose Context file on the overview. Inspect the assistant-neutral draft and save Markdown. Generate a fresh copy when your project changes.
+
+24
+00:03:46.240 --> 00:03:56.440
+Choose Checkpoint, then Snapshot and copy request. Paste that prompt into Claude. Import its reply as Claude on the same branch, and review the changes.
+
+25
+00:03:56.440 --> 00:04:04.920
+Open Timeline. The activity grid shows revisions by day. Choose Compare dates to check what changed between two saved versions.
+
+26
+00:04:04.920 --> 00:04:10.600
+Select the earlier and later revisions using the dates and version numbers. Click Compare.
+
+27
+00:04:10.600 --> 00:04:20.880
+Here the pairing timeout changed. To recover older context, return to Timeline, select a version and confirm Restore. This leaves your source code alone.
+
+28
+00:04:20.880 --> 00:04:33.880
+In Performance, Intelligent follows Low Power Mode. Eco reduces visual effects. Ultra Eco also shrinks result batches. Enable clipboard expiry to clear unchanged handoffs after a minute.
+
+29
+00:04:33.880 --> 00:04:45.920
+In Privacy, enable the launch lock or use Lock now. For encrypted storage, choose Encrypt project. Save your password safely. Names stay visible and full-text search is disabled.
+
+30
+00:04:45.920 --> 00:04:56.840
+Under Data and backups choose Encrypted backup. Import project archive restores a separate copy with the same password. Export full project creates an unencrypted file.
+
+31
+00:04:56.840 --> 00:05:08.280
+Expand Storage by project to see payload sizes. Compact library reclaims unused space. Archive finished projects to keep their history, and open their rows to restore them.
+
+32
+00:05:08.280 --> 00:05:19.840
+History retention is optional for single-branch projects. Back up first. Choose how many revisions to keep. Typing the project name and confirming permanently removes older versions.
+
+33
+00:05:19.840 --> 00:05:29.240
+Use the removal guide if you ever uninstall. For your next session, open All projects, select Orbit, and resume with the assistant you choose.
+

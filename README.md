@@ -6,7 +6,7 @@
 
 A local project library for Mac. Carry decisions, constraints and unfinished work from one AI conversation to the next.
 
-**[Download for Apple silicon](https://github.com/sidhartha182/continuum/releases/download/v2.0.0/Continuum.dmg)**  ·  [Product film · 0:47](https://github.com/sidhartha182/continuum/releases/download/v2.0.0/Continuum-Product-2.mp4)  ·  [Walkthrough · 5:29](https://github.com/sidhartha182/continuum/releases/download/v2.0.0/Continuum-Walkthrough-2.mp4)
+**[Explore the website](https://sidhartha182.github.io/continuum/)**  ·  **[Download for Apple silicon](https://github.com/sidhartha182/continuum/releases/download/v2.0.0/Continuum.dmg)**  ·  [Product film · 0:47](https://github.com/sidhartha182/continuum/releases/download/v2.0.0/Continuum-Product-2.mp4)  ·  [Walkthrough · 5:29](https://github.com/sidhartha182/continuum/releases/download/v2.0.0/Continuum-Walkthrough-2.mp4)
 
 [![Animated preview of Continuum, showing the project grid and Project DNA](media/Preview.gif)](https://github.com/sidhartha182/continuum/releases/download/v2.0.0/Continuum-Product-2.mp4)
 
