@@ -1,0 +1,39 @@
+CONTINUUM   /   Switch your AI. Keep your context.
+
+Apple silicon, macOS 14 or newer. Locally signed, without Apple notarization.
+
+INSTALL
+Drag Continuum to Applications. Eject this disk image and open the installed
+app. Proceed only if you trust the source. Keep macOS protections enabled.
+
+FIRST HANDOFF
+Choose Try the Orbit walkthrough. Review the conflicting invitation rules.
+Select the confirmed value. Choose Continue with AI, then Copy handoff.
+Paste it into the assistant you use. Import its reply to review updates.
+The optional Orbit tutorial is fictional. Your projects are separate.
+
+⌘K  Search and commands      ⌘N  New project
+⌘I  Import                   ⌘Return  Handoff
+
+PRIVACY
+Works offline. Optional model use is configured in Settings. Review the
+full draft before sharing. Pattern matching may miss sensitive information.
+Project protection and encrypted backups are optional. Save passwords safely.
+
+BACKUP AND REMOVAL
+Export projects individually in Settings → Data & backups. Remove any saved
+keys in Settings before quitting. Move the app to Trash. To erase the local
+library as well, remove ~/Library/Application Support/Continuum. External
+archives, downloads and previously exported files are separate.
+
+UPGRADING
+Export any important projects with the old app first. Quit the older app.
+Replace it in Applications. The first launch upgrades the local library.
+Older versions cannot open the upgraded database.
+
+NEW CONTROLS
+All projects offers grid, list and board views. Open a project and use
+Organize to set tags, collections, favourites, privacy and shared context.
+Use Import for clipboard, selected Codex sessions or a trusted Git folder.
+Project DNA shows activity and lets you resume with different assistants.
+Settings includes energy modes, app lock, storage tools and encrypted backups.

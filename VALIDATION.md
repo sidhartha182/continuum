@@ -1,0 +1,19 @@
+# Validation and limitations
+
+Local Apple silicon Mac, macOS 26.4, Swift 6.3.2. Synthetic fixtures only. No developer account or online credentials used.
+
+- 51 Node logic assertions cover structured extraction, secret patterns, invalid or oversized fields, chat formats, conflicting values, pins, budgets and seven handoff modes across three formats.
+- 87 native Swift/WebKit checks include onboarding, source masking, insertion of inert markup, manual CRUD, conflict outcomes, branch isolation, selective merge, restoring a new revision, redacted draft assembly, FTS5, corruption rejection, reimport as a separate project, history retention, deletion, concurrent-write refusal, settings, light and dark routes, command palette, offline relevance and a 10,000-line source. A second SQLite connection verified saved state and integrity.
+- A separate temporary database exercised 10,000 synthetic record inserts, scoped search, failed transaction rollback, reopening and integrity boundaries. File tests checked creation, backup, stale content, symlink prevention and size rejection. Provider URL tests cover allowed destinations and invalid compatible URLs.
+- The release script verifies the disk image, mounts it read-only, checks the signature, application executable and UI files, launches with empty isolated storage, checks SQLite integrity and unmounts.
+- A 20-second quiet first-run sample after 6 seconds of warmup measured roughly 76.6 MiB combined physical footprint, including a 23.66 MiB host, 33.36 MiB WebContent, 14.74 MiB GPU and 4.86 MiB Networking. About 0.076% of one core combined. WebKit helper attribution used new helper process IDs since launch. This is a short engineering sample, not a battery-life prediction, peak bound or guarantee on another machine. Active large imports, more windows or a separate model runtime can consume significantly more.
+
+- Version 2 tests used 420 synthetic list entries, 10,000 database inserts, a temporary Git working tree, session file discovery, schema 1 migration, private search exclusion, history trimming, compressed record reads and encrypted archive recovery. Wrong passwords were rejected. This does not test real Touch ID, user clipboard data, operating system password dialogs, active power draw or actual battery discharge.
+
+## Limits
+
+- Manually selected text and supported JSON only. No automatic account sync. No ZIP/PDF/image ingestion. 8 MB per source. Up to 100 rule proposals per source. Very large imports must be split. Raw transcript reading starts with a 50,000-character page. A handoff estimate uses UTF-8 bytes, not a provider tokenizer.
+- Only explicit matching keys and a few recognized patterns trigger offline conflicts. Review suggestions manually. Relevant record lookup optionally reranks up to 50 excerpts. Model analysis takes a bounded excerpt. No persistent embedding daemon. Full-text search returns the best 250 hits before narrowing by category and date.
+- Project name and overview are shared across branches. Branches isolate record states. Comparison brings confirmed incoming records and associated sources, not automatic file merges or deletions. A complete archive is limited to 90 MB of serialized project payload. Export before the limit. Current project metadata is capped at 16 MB. Default plaintext records and exports with optional project protection and encrypted backups. A checksum is not an authenticity guarantee.
+- The test harness exercised the native engine and UI with isolated fixtures, not live provider accounts, actual Keychain approval, system-wide shortcut conflicts, every native save dialog, VoiceOver certification, long-duration thermal behavior, notarization, Intel hardware or older macOS releases. No independent security audit.
+- Source data can contain adversarial instructions. The application treats text as data. A receiving assistant can still follow bad advice. Inspect all copied text and instruction files.
